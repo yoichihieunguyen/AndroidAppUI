@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">"Dashboard"</string>
+    <string name="hi">Lets cook,</string>
+    <string name="hieu">Hieu!</string>
+    <string name="search_elements">Search dishes</string>
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="add">Add</string>
+    <string name="reels">Reels</string>
+    <string name="profile">Profile</string>
+</resources>
