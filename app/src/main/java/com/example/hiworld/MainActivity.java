@@ -1,5 +1,6 @@
 package com.example.hiworld;
 
+import android.content.Intent;
 import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
@@ -7,6 +8,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+
+import com.google.android.material.bottomnavigation.BottomNavigationView;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -19,6 +22,19 @@ public class MainActivity extends AppCompatActivity {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
+        });
+        BottomNavigationView botNav = findViewById(R.id.bottomNavView);
+        botNav.setSelectedItemId(R.id.menuHome);
+
+        botNav.setOnItemSelectedListener(menuItem -> {
+            int id = menuItem.getItemId();
+            if (id == R.id.menuHome) {
+                return true;
+            } else if (id == R.id.menuProfile){
+                Intent intent = new Intent(MainActivity.this, ProfileeActivity.class);
+                startActivity(intent);
+            }
+            return false;
         });
     }
 }

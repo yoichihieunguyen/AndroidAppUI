@@ -20,7 +20,7 @@
         android:background="@drawable/white_rectangle_background"
         android:src="@drawable/ic_back"
         android:contentDescription="Back"
-        app:backgroundTint="@color/colorPrimaryDark"
+        app:backgroundTint="@color/colorWhite"
         app:layout_constraintTop_toTopOf="@id/imgFood"
         app:layout_constraintStart_toStartOf="parent"
         android:layout_margin="16dp"/>
